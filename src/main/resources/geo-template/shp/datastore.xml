@@ -1,0 +1,22 @@
+<dataStore>
+    <id>{datastoreId}</id>
+    <name>{layername}</name>
+    <type>Shapefile</type>
+    <enabled>true</enabled>
+    <workspace>
+        <id>{workspaceId}</id>
+    </workspace>
+    <connectionParameters>
+        <entry key="charset">UTF-8</entry>
+        <entry key="filetype">shapefile</entry>
+        <entry key="create spatial index">true</entry>
+        <entry key="memory mapped buffer">false</entry>
+        <entry key="timezone">Asia/Shanghai</entry>
+        <entry key="enable spatial index">true</entry>
+        <entry key="namespace">#</entry>
+        <entry key="cache and reuse memory maps">true</entry>
+        <entry key="url">file:{shpPath}</entry>
+        <entry key="fstype">shape</entry>
+    </connectionParameters>
+    <__default>false</__default>
+</dataStore>

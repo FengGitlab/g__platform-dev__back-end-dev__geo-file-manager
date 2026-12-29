@@ -1,0 +1,42 @@
+<featureType>
+    <id>{featuretypeId}</id>
+    <name>{layername}</name>
+    <nativeName>{layername}</nativeName>
+    <namespace>
+        <id>{namespaceId}</id>
+    </namespace>
+    <title>{layername}</title>
+    <keywords>
+        <string>features</string>
+        <string>{layername}</string>
+    </keywords>
+    <nativeCRS>{wkt}</nativeCRS>
+    <srs>EPSG:4326</srs>
+    <nativeBoundingBox>
+        <minx>{minx}</minx>
+        <maxx>{maxx}</maxx>
+        <miny>{miny}</miny>
+        <maxy>{maxy}</maxy>
+        <crs>EPSG:4326</crs>
+    </nativeBoundingBox>
+    <latLonBoundingBox>
+        <minx>{minx}</minx>
+        <maxx>{maxx}</maxx>
+        <miny>{miny}</miny>
+        <maxy>{maxy}</maxy>
+        <crs>EPSG:4326</crs>
+    </latLonBoundingBox>
+    <projectionPolicy>REPROJECT_TO_DECLARED</projectionPolicy>
+    <enabled>true</enabled>
+    <store class="dataStore">
+        <id>{datastoreId}</id>
+    </store>
+    <serviceConfiguration>false</serviceConfiguration>
+    <maxFeatures>0</maxFeatures>
+    <numDecimals>0</numDecimals>
+    <padWithZeros>false</padWithZeros>
+    <forcedDecimal>false</forcedDecimal>
+    <overridingServiceSRS>false</overridingServiceSRS>
+    <skipNumberMatched>false</skipNumberMatched>
+    <circularArcPresent>false</circularArcPresent>
+</featureType>

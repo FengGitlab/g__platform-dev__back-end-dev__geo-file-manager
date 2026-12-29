@@ -1,0 +1,15 @@
+<layer>
+    <name>{layername}</name>
+    <id>{layerId}</id>
+    <type>RASTER</type>
+    <defaultStyle>
+        <id>{styleId}</id>
+    </defaultStyle>
+    <resource class="coverage">
+        <id>{coverageId}</id>
+    </resource>
+    <attribution>
+        <logoWidth>0</logoWidth>
+        <logoHeight>0</logoHeight>
+    </attribution>
+</layer>

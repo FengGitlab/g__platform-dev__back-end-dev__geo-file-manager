@@ -1,0 +1,11 @@
+<coverageStore>
+    <id>{coveragestoreId}</id>
+    <name>{layername}</name>
+    <type>GeoTIFF</type>
+    <enabled>true</enabled>
+    <workspace>
+        <id>{workspaceId}</id>
+    </workspace>
+    <__default>false</__default>
+    <url>file:{tifPath}</url>
+</coverageStore>
