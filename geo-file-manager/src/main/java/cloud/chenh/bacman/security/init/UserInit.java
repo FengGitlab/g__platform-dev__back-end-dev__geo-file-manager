@@ -17,7 +17,7 @@ public class UserInit implements ApplicationRunner {
     @Value("${security.auth.user.root.preset:root}")
     private String[] rootUsers;
 
-    @Value("${security.auth.user.root.password:123456}")
+    @Value("${security.auth.user.root.password:REDACTED_CREDENTIAL}")
     private String rootPassword;
 
     @Autowired
